@@ -1,0 +1,35 @@
+# Terraform
+
+## Diretório de módulos e providers baixados pelo terraform init
+.terraform/
+
+## Arquivos de estado (nunca versionar estado local)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+## Arquivo de lock de dependências (manter no versionamento)
+# .terraform.lock.hcl  ← remova este comentário para ignorar o lock file
+
+## Planos gerados pelo terraform plan
+*.tfplan
+*.plan
+
+## Variáveis com segredos (nunca versionar)
+*.tfvars
+!*.tfvars.example
+
+## Logs e overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+## Arquivos gerados por IDEs e SOs
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
